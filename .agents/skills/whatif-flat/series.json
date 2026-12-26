@@ -1,0 +1,12 @@
+{
+  "cast": {
+    "dao": {"shirt":"#ffb443","pants":"#283551","hair":"#392339","seed":4}
+  },
+  "shots": {
+    "alarm": ["street","dao",3,"ถ้าเมืองนี้มีซอมบี้","What if zombies came to town?"],
+    "run": ["escape","dao",3,"ดาววิ่งหนีทันไหม","Can Dao outrun them?"],
+    "safe": ["mountains","dao",3,"บนเขายังเงียบสงบ","All quiet on the ridge."],
+    "night": ["mountains","dao",3,"คืนนี้ดาวจะไปไหน","Where will Dao go tonight?"]
+  },
+  "episodes": {"escape":["alarm","run","safe"],"return":["night","run"]}
+}
